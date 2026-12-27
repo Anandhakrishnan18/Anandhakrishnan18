@@ -13,31 +13,31 @@ What I'm Currently Working On:
 - Building projects using React.js, Next.js, Node.js, and databases.
 - Practicing Data Structures and Algorithms to strengthen my problem-solving skills.
 
-Tech Stack & Tools
+Tech Stack & Tools:
 
-Frontend Development:
+=>Frontend Development:
 - HTML5
 - CSS3
 - JavaScript
 - React.js
 - Next.js
 
-Backend Development:
+=>Backend Development:
 - Node.js
 - Express.js
 - REST APIs
 
-Databases:
+=>Databases:
 - MySQL
 - MongoDB
 
-Programming & Problem Solving:
+=>Programming & Problem Solving:
 - Java
 - Python
 - Data Structures & Algorithms (DSA)
 - Problem Solving
 
-Tools & Platforms:
+=>Tools & Platforms:
 - Git & GitHub
 - VS Code
 - Postman
