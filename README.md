@@ -51,4 +51,4 @@ Beyond Coding:
 Connect With Me
 
 - LinkedIn: "https://www.linkedin.com/in/anandhakrishnan-b-84471a32b/" 
-- Email: "anandh4396@gmail.com" 
+- Email: "anandhbalaji01@gmail.com" 
