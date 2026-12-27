@@ -1,16 +1,54 @@
-## Hi there 👋
+Hi, I'm Anandhakrishnan B
+AI & Data Science Student | Full Stack Web Developer
 
-<!--
-**Anandhakrishnan18/Anandhakrishnan18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+About Me:
+- I'm Anandhakrishnan B, a 3rd-year B.Tech student in Artificial Intelligence and Data Science at RIT.
+- Passionate about Full Stack Web Development and Software Engineering.
+- Interested in building scalable, user-friendly web applications and solving real-world problems through technology.
+- Continuously improving my development skills and exploring new technologies.
 
-Here are some ideas to get you started:
+What I'm Currently Working On:
+- Currently undergoing a Web Development Internship at Tarcin Robotics.
+- Improving my skills in Full Stack Development and modern web technologies.
+- Building projects using React.js, Next.js, Node.js, and databases.
+- Practicing Data Structures and Algorithms to strengthen my problem-solving skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tech Stack & Tools
+
+Frontend Development:
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Next.js
+
+Backend Development:
+- Node.js
+- Express.js
+- REST APIs
+
+Databases:
+- MySQL
+- MongoDB
+
+Programming & Problem Solving:
+- Java
+- Python
+- Data Structures & Algorithms (DSA)
+- Problem Solving
+
+Tools & Platforms:
+- Git & GitHub
+- VS Code
+- Postman
+- MongoDB Compass
+
+Beyond Coding:
+- Strong interest in analytical thinking and problem-solving.
+- Continuously improving communication and teamwork skills.
+- Enjoy learning new technologies and collaborating on development projects.
+
+Connect With Me
+
+- LinkedIn: "https://www.linkedin.com/in/anandhakrishnan-b-84471a32b/" 
+- Email: "anandh4396@gmail.com" 
